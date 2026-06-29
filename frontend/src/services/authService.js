@@ -1,4 +1,4 @@
-mmimport { apiFetch } from '../utils/api';
+import { apiFetch } from '../utils/api';
 
 export const adminLogin = (uname, psw) =>
 	apiFetch('/login', {
