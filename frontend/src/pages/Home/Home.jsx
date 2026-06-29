@@ -4,6 +4,8 @@ import Navbar from '../../components/layout/Navbar';
 import Footer from '../../components/layout/Footer';
 import '../../styles/home.css';
 
+import { getCategories, getProductsByCategory } from '../../services/productService';
+
 const CountdownTimer = () => {
 	const calculateTimeLeft = () => {
 		const now = new Date();

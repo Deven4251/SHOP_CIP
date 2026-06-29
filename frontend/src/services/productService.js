@@ -26,7 +26,11 @@ export const deleteCategory = (cid) =>
 
 export const getProducts = () =>
 	apiFetch('/adminproduct', { method: 'GET' });
-
+export const getFilteredProducts = (categoryId, sortName, sortPrice) => {
+	return apiFetch(`/products?categoryId=${categoryId}&sortName=${sortName}&sortPrice=${sortPrice}`, {
+		method: 'GET'
+	});
+};
 export const getProductsByCategory = (catid) =>
 	apiFetch('/productbycat', {
 		method: 'POST',
